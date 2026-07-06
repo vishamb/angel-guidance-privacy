@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Angel Guidance</title>
+    <style>
+      :root {
+        --bg: #050d1a;
+        --surface: #0d1130;
+        --surface2: #141840;
+        --gold: #b8860b;
+        --gold-l: #f0dfa0;
+        --gold-d: #7a5e24;
+        --text: #e8e0d0;
+        --muted: #8888a0;
+        --divider: #1e2250;
+        --indigo: #5a67d8;
+        --radius: 14px;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Georgia, "Times New Roman", serif;
+        background: var(--bg);
+        color: var(--text);
+        min-height: 100vh;
+        padding: 0 0 80px;
+      }
+
+      /* ── Header ── */
+      header {
+        background: linear-gradient(180deg, #07091f 0%, #050d1a 100%);
+        border-bottom: 1px solid var(--divider);
+        padding: 48px 24px 36px;
+        text-align: center;
+      }
+
+      header .halo-wrap {
+        display: inline-block;
+        margin-bottom: 18px;
+      }
+
+      header .halo {
+        display: inline-block;
+        border: 3px solid var(--gold-l);
+        border-radius: 50%;
+        width: 72px;
+        height: 72px;
+        line-height: 66px;
+        font-size: 36px;
+        color: var(--gold-l);
+        text-align: center;
+        box-shadow: 0 0 24px rgba(240, 223, 160, 0.18);
+      }
+
+      header h1 {
+        font-family: Georgia, serif;
+        font-size: clamp(26px, 5vw, 40px);
+        color: var(--gold-l);
+        letter-spacing: 2px;
+        margin-bottom: 6px;
+      }
+
+      header .subtitle {
+        font-size: 16px;
+        color: var(--muted);
+        font-family: Arial, sans-serif;
+        letter-spacing: 0.5px;
+      }
+
+      header .deco {
+        margin-top: 16px;
+        font-size: 20px;
+        color: var(--gold);
+        letter-spacing: 6px;
+        opacity: 0.7;
+      }
+
+      /* ── Container ── */
+      .container {
+        max-width: 760px;
+        margin: 48px auto 0;
+        padding: 0 24px;
+      }
+
+      /* ── Info banner ── */
+      .banner {
+        background: var(--surface);
+        border: 1px solid var(--divider);
+        border-left: 4px solid var(--gold);
+        border-radius: var(--radius);
+        padding: 18px 22px;
+        margin-bottom: 40px;
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .banner strong {
+        color: var(--text);
+      }
+
+      /* ── Section ── */
+      section {
+        margin-bottom: 36px;
+      }
+
+      section h2 {
+        font-family: Georgia, serif;
+        font-size: 20px;
+        color: var(--gold-l);
+        margin-bottom: 14px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--divider);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      section h2 .num {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: var(--gold-d);
+        color: var(--bg);
+        font-size: 13px;
+        font-weight: bold;
+        font-family: Arial, sans-serif;
+        flex-shrink: 0;
+      }
+
+      section p,
+      section li {
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+        color: var(--text);
+        line-height: 1.75;
+        opacity: 0.9;
+      }
+
+      section ul,
+      section ol {
+        padding-left: 22px;
+        margin-top: 8px;
+      }
+
+      section li {
+        margin-bottom: 6px;
+      }
+
+      section p + p {
+        margin-top: 12px;
+      }
+
+      .highlight {
+        background: var(--surface);
+        border: 1px solid var(--divider);
+        border-radius: var(--radius);
+        padding: 16px 20px;
+        margin-top: 12px;
+      }
+
+      .highlight p,
+      .highlight li {
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      .tag {
+        display: inline-block;
+        background: var(--surface2);
+        border: 1px solid var(--divider);
+        border-radius: 20px;
+        padding: 3px 12px;
+        font-family: monospace;
+        font-size: 13px;
+        color: var(--gold);
+        margin: 2px 2px;
+      }
+
+      /* ── Contact card ── */
+      .contact-card {
+        background: var(--surface);
+        border: 1px solid var(--gold-d);
+        border-radius: var(--radius);
+        padding: 24px;
+        text-align: center;
+        margin-top: 12px;
+      }
+
+      .contact-card p {
+        font-size: 15px;
+        color: var(--muted);
+        margin-bottom: 10px;
+      }
+
+      .contact-card a {
+        color: var(--gold-l);
+        text-decoration: none;
+        font-size: 17px;
+        font-family: Arial, sans-serif;
+      }
+
+      .contact-card a:hover {
+        text-decoration: underline;
+      }
+
+      /* ── Footer ── */
+      footer {
+        margin-top: 60px;
+        text-align: center;
+        padding: 32px 24px;
+        border-top: 1px solid var(--divider);
+        font-family: Arial, sans-serif;
+      }
+
+      footer .deco {
+        font-size: 18px;
+        color: var(--gold);
+        letter-spacing: 5px;
+        opacity: 0.6;
+      }
+      footer p {
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ═══════════════════════════════ HEADER ═══════════════════════════════════ -->
+    <header>
+      <div class="halo-wrap">
+        <div class="halo">✦</div>
+      </div>
+      <h1>Angel Guidance</h1>
+      <p class="subtitle">Privacy Policy</p>
+      <p class="deco">✦ · ✦ · ✦</p>
+    </header>
+
+    <!-- ═══════════════════════════════ BODY ═════════════════════════════════════ -->
+    <div class="container">
+      <div class="banner">
+        <strong>Effective Date:</strong> 5 July 2026 &nbsp;·&nbsp;
+        <strong>App:</strong> Angel Guidance &nbsp;·&nbsp;
+        <strong>Developer:</strong> Visham B<br /><br />
+        This policy explains what information Angel Guidance collects, how it is
+        used, and your rights as a user. We take your privacy seriously — this
+        app is designed to work entirely on your device with no personal data
+        sent to external servers.
+      </div>
+
+      <!-- 1 -->
+      <section>
+        <h2><span class="num">1</span> Information We Collect</h2>
+        <p>
+          Angel Guidance is a <strong>fully offline, local-only app</strong>. It
+          does not require you to create an account and does not collect,
+          transmit, or share any personally identifiable information with us or
+          any third party.
+        </p>
+        <p>
+          The following data is stored exclusively on your device using
+          Android's local storage (AsyncStorage) and is never sent anywhere:
+        </p>
+        <div class="highlight">
+          <ul>
+            <li>
+              <span class="tag">appLanguage</span> — your preferred display
+              language (e.g. "EN", "FR")
+            </li>
+            <li>
+              <span class="tag">@hasSeenOnboarding</span> — a flag recording
+              whether you have completed the first-launch walkthrough
+            </li>
+            <li>
+              <span class="tag">journal entries</span> — any personal notes or
+              reflections you write in the in-app journal
+            </li>
+            <li>
+              <span class="tag">favorites</span> — cards, prayers, or messages
+              you have saved as favorites
+            </li>
+            <li>
+              <span class="tag">streak data</span> — your daily usage streak
+              count
+            </li>
+          </ul>
+        </div>
+        <p style="margin-top: 14px">
+          All of this data lives only on your phone. Uninstalling the app
+          removes it entirely.
+        </p>
+      </section>
+
+      <!-- 2 -->
+      <section>
+        <h2><span class="num">2</span> Information We Do NOT Collect</h2>
+        <p>We do not collect:</p>
+        <ul>
+          <li>Your name, email address, or any other personal identifiers</li>
+          <li>Your location or device GPS data</li>
+          <li>Device identifiers (IMEI, advertising ID, etc.)</li>
+          <li>Usage analytics or crash reports sent to our servers</li>
+          <li>Photos, contacts, or any other device data</li>
+          <li>
+            Payment information (the app is free with no in-app purchases)
+          </li>
+        </ul>
+      </section>
+
+      <!-- 3 -->
+      <section>
+        <h2><span class="num">3</span> How Your Data Is Used</h2>
+        <p>
+          The data stored locally on your device is used solely to provide the
+          app's features:
+        </p>
+        <ul>
+          <li>
+            Remembering your language preference so the app opens in your chosen
+            language
+          </li>
+          <li>Skipping the onboarding slides on subsequent launches</li>
+          <li>
+            Displaying your journal entries and favorites when you return to
+            those sections
+          </li>
+          <li>
+            Tracking your daily usage streak to encourage spiritual consistency
+          </li>
+        </ul>
+        <p>
+          None of this data is used for advertising, profiling, or any purpose
+          beyond making the app work for you.
+        </p>
+      </section>
+
+      <!-- 4 -->
+      <section>
+        <h2><span class="num">4</span> Third-Party Services</h2>
+        <p>
+          Angel Guidance does not integrate any third-party analytics,
+          advertising, or tracking SDKs. The app does not make network requests
+          to external APIs on your behalf.
+        </p>
+        <p>
+          The app is distributed through the <strong>Google Play Store</strong>.
+          Google may collect certain device and usage information as part of
+          their platform — please refer to
+          <a
+            href="https://policies.google.com/privacy"
+            style="color: var(--gold-l)"
+            >Google's Privacy Policy</a
+          >
+          for details on their data practices.
+        </p>
+      </section>
+
+      <!-- 5 -->
+      <section>
+        <h2><span class="num">5</span> Children's Privacy</h2>
+        <p>
+          Angel Guidance is not directed at children under the age of 13. We do
+          not knowingly collect any information from children. If you believe a
+          child has provided information through this app, please contact us and
+          we will take appropriate steps.
+        </p>
+      </section>
+
+      <!-- 6 -->
+      <section>
+        <h2><span class="num">6</span> Data Security</h2>
+        <p>
+          Because all data is stored locally on your device, its security is
+          tied to your device's own security settings (screen lock, encryption,
+          etc.). We recommend keeping your device's operating system up to date
+          and using a screen lock to protect your personal information.
+        </p>
+      </section>
+
+      <!-- 7 -->
+      <section>
+        <h2><span class="num">7</span> Your Rights</h2>
+        <p>
+          Since all data is stored locally on your device, you have full control
+          over it at all times:
+        </p>
+        <ul>
+          <li>
+            <strong>Access &amp; Review:</strong> All your data is visible
+            within the app (journal, favorites, settings)
+          </li>
+          <li>
+            <strong>Delete:</strong> Uninstalling the app permanently deletes
+            all locally stored data
+          </li>
+          <li>
+            <strong>Reset onboarding:</strong> Clear the app's storage via
+            Android Settings → Apps → Angel Guidance → Clear Data
+          </li>
+        </ul>
+        <p>There is no account to delete because no account is ever created.</p>
+      </section>
+
+      <!-- 8 -->
+      <section>
+        <h2><span class="num">8</span> Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. If we make
+          material changes we will update the Effective Date at the top of this
+          page. We encourage you to review this policy periodically. Continued
+          use of the app after any changes constitutes your acceptance of the
+          revised policy.
+        </p>
+      </section>
+
+      <!-- 9 -->
+      <section>
+        <h2><span class="num">9</span> Contact Us</h2>
+        <p>
+          If you have any questions, concerns, or requests regarding this
+          Privacy Policy, please reach out:
+        </p>
+        <div class="contact-card">
+          <p>Developer: <strong style="color: var(--text)">Visham B</strong></p>
+          <a href="mailto:vishamb14@gmail.com">vishamb14@gmail.com</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════════ -->
+    <footer>
+      <div class="deco">✦ · ✦ · ✦</div>
+      <p>© 2026 Visham B · Angel Guidance · All rights reserved</p>
+      <p style="margin-top: 6px">This policy was last updated on 5 July 2026</p>
+    </footer>
+  </body>
+</html>
